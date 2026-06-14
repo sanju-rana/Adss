@@ -4,7 +4,7 @@ import "./App.css";
 
 const Appmap = ({ coordinate }) => {
     const { isLoaded } = useLoadScript({
-        googleMapsApiKey: "AIzaSyAhuKybZek9mjXlSXBqLV70VpHa_w2yJ24",
+        googleMapsApiKey: "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
     });
     const center = useMemo(() => ({ lat: 18.52043, lng: 73.856743 }), []);
     return (
